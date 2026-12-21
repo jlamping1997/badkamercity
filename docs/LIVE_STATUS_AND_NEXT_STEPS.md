@@ -1,3 +1,3 @@
-# Technische status — geen actuele liveclaim
+# Historische status
 
-De vorige volledige status van 23 november staat [ongewijzigd in het archief](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/LIVE_STATUS_AND_NEXT_STEPS.md). De latere [overdracht van 2 december](https://github.com/jlamping1997/badkamercity/blob/768c2a30128e7ee7158c452c0e2c7831bae9fbcb/docs/STATUS_2026-12-02.md) is geen volledige Git/live-synchronisatie. Eerst de echte MAIN en codebron vaststellen; geen oud thema deployen. Actuele planning/voortgang: [privé werkruimte](https://github.com/jlamping1997/badkamercity-shopify-theme).
+De actuele status en nieuwe werkzaamheden worden uitsluitend bijgehouden in de [private centrale werkruimte](https://github.com/jlamping1997/badkamercity-shopify-theme). Deze publieke repository is historische bron. Zie [archiefregister](ARCHIVE.md) voor de originele dossiers. Gebruik geen historische theme-ID of code voor een live deploy.

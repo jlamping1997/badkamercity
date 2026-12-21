@@ -1,3 +1,9 @@
+# Historische repository — 21 december 2026
+
+**Niet meer gebruiken voor nieuwe uitvoerende Badkamercity-taken.** De [private centrale werkruimte](https://github.com/jlamping1997/badkamercity-shopify-theme) bevat de actuele geverifieerde Shopify-snapshot, scripts en planning. Lees daar de actuele AGENTS.md en planning/STATUS.md. De onderstaande technische veiligheidsregels blijven historische achtergrond; oude branch- en statusverwijzingen zijn niet meer leidend. Geen live deployment of wijziging vanuit deze repo.
+
+---
+
 # Actuele ingang vanaf 21 december 2026
 
 De openbare main is opgeschoond tot technische kerncontracten en historische theme-root. Voor de centrale 2027-planning en actieve status: [privé werkruimte](https://github.com/jlamping1997/badkamercity-shopify-theme). De oude documenten en evidence zijn onveranderd bewaard op [archiefcommit](https://github.com/jlamping1997/badkamercity/tree/2b611ae94a6e1834396649e1e7a423e06d871c9d) en [archieftak](https://github.com/jlamping1997/badkamercity/tree/archive/pre-masterplan-2026-12-21). De onderstaande bestaande veiligheidsregels blijven gelden. Verwijzingen naar oude, niet meer op main aanwezige `docs/…`-paden en gedateerde statussen lees je op het exacte archiefcommit of op de genoemde codebranch; zie [archiefregister](docs/ARCHIVE.md). De oude theme-root en alle gedateerde theme-ID's zijn geen actuele deploybron. Stel live MAIN en versie vast voor elke codewijziging.
