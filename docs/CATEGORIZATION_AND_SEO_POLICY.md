@@ -109,7 +109,7 @@ Sinds TILE-LOOK-01 (9 november 2026) is het bestaande merchantveld `tiles.look` 
 
 Behoud bij feed-, CSV- en productupdates de bestaande lookwaarden en afgeleide tags. Vervang geen volledige taglijst door een bronlijst waarin die tags ontbreken. De gewone looktag is gelijk aan de consumentwaarde; Decoratief gebruikt de bestaande categorietag Decortegel en Terrazzo gebruikt tag Terrazzo. Behoud terechte secundaire categorieplaatsen. Er zijn geen nieuwe SEO-pagina's voor Effen, Handvormlook of Terracottalook gepubliceerd.
 
-Onderbouw aanvullingen met exacte SKU-/familiecontext en gecontroleerde productbeelden. Gebruik geen algemene titel- of BMNUni-regel. Noteer twijfelgevallen en schrijf een look niet als technische specificatie. De metadata zijn toegepast; het nieuwe VPS-filter staat klaar voor eigenaaruitvoering. [Resultaat, bron en grenzen](filters/tile-look-2026-11-09/README.md).
+Onderbouw aanvullingen met exacte SKU-/familiecontext en gecontroleerde productbeelden. Gebruik geen algemene titel- of BMNUni-regel. Noteer twijfelgevallen en schrijf een look niet als technische specificatie. De metadata zijn toegepast; het nieuwe VPS-filter staat klaar voor eigenaaruitvoering. [Resultaat, bron en grenzen](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/filters/tile-look-2026-11-09/README.md).
 
 ## 7. Nieuwe categorie of SEO-/seriepagina onderzoeken
 
@@ -149,7 +149,7 @@ Dit zijn kandidaten, geen bewezen populaire zoekwoorden of geplande publicaties.
 
 ## 9. Eerste inventaris en bewijsgrenzen
 
-Zie [machineleesbare bron en startregister](categorization/2026-10-29/baseline-and-decisions.json).
+Zie [machineleesbare bron en startregister](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/categorization/2026-10-29/baseline-and-decisions.json).
 Read-only Shopify-controle eerder in deze doorlopende werksessie op 29 oktober:
 - 9 menu's; hoofdmenu 11 ingangen, 156 vermeldingen naar 144 unieke bestemmingen.
 - 226 collecties, volledig gepagineerd: 209 default, 16 category-landing, 1 bc-meubelhub.
@@ -163,7 +163,7 @@ De geregistreerde categorieaantallen zijn Admin-lidmaatschappen, geen aantallen 
 
 ## 10. Kleine concurrentiesteekproef en officiële bronnen
 
-Onderzocht 29 oktober 2026. Hergebruik ook [de historische concurrentieanalyse](COMPETITOR_SEO_ANALYSIS.md); de augustusmetingen zijn geen actuele feiten.
+Onderzocht 29 oktober 2026. Hergebruik ook [de historische concurrentieanalyse](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/COMPETITOR_SEO_ANALYSIS.md); de augustusmetingen zijn geen actuele feiten.
 
 | Bron | Werkelijk waargenomen | Wat we ervan gebruiken |
 | --- | --- | --- |
@@ -204,4 +204,4 @@ Geen onderzoeksautomatisering of periodieke taak aangemaakt.
 - Bij nieuw merk, nieuw producttype of nieuwe SEO-pagina eerst dit contract lezen. Nieuwe uitzonderingen eenmaal hier of in een gelinkt dossier documenteren.
 - Git is openbaar. Alleen openbare categorie-/productfeiten en eigen beslissingen opslaan; geen klantdata, inkoopvoorwaarden of private bronexports.
 
-Verwijzingen: [productplan](PRODUCT_CONTENT_PLAN.md), [toekomstprojecten](FUTURE_CONTENT_AND_PRODUCT_PROJECTS.md), [categorie-renderers](architecture/components/COLLECTIONS_AND_HUBS.md), [productdata](architecture/PRODUCT_DATA.md), [SEO-uitvoer](architecture/components/SEO_AND_LOCALIZATION.md).
+Verwijzingen: [productplan](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/PRODUCT_CONTENT_PLAN.md), [toekomstprojecten](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/FUTURE_CONTENT_AND_PRODUCT_PROJECTS.md), [categorie-renderers](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/architecture/components/COLLECTIONS_AND_HUBS.md), [productdata](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/architecture/PRODUCT_DATA.md), [SEO-uitvoer](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/architecture/components/SEO_AND_LOCALIZATION.md).

@@ -4,10 +4,10 @@
 
 | Onderdeel | Status | Bewijs |
 | --- | --- | --- |
-| Shopify-checkout, vier tariefgroepen | LIVE; op 17 november native teruggelezen | [Readback en actuele telling](repairs/2026-11-16-shipping/documentation-check-2026-11-17.json) |
-| Gemengde manden en gratisgrenzen | 18 echte tariefquotes geslaagd op 16 november; niet herhaald op 17 november | [Tariefquotes](repairs/2026-11-16-shipping/native-quotes.json) |
-| Bezorgpagina en pakketverzendtekst | Eigenaarpublicatie eerder gecontroleerd; huidige MAIN 196690379018 | [Publicatie en voorbereiding](repairs/2026-11-16-shipping/shipping-copy-preview.json) |
-| Google-proef Wandtegels → pallet | Eén positief voorbeeld zichtbaar op eigenaarscreenshot van 17 november | [Preview en huidige correctie](repairs/2026-11-16-shipping/documentation-check-2026-11-17.json) |
+| Shopify-checkout, vier tariefgroepen | LIVE; op 17 november native teruggelezen | [Readback en actuele telling](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/repairs/2026-11-16-shipping/documentation-check-2026-11-17.json) |
+| Gemengde manden en gratisgrenzen | 18 echte tariefquotes geslaagd op 16 november; niet herhaald op 17 november | [Tariefquotes](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/repairs/2026-11-16-shipping/native-quotes.json) |
+| Bezorgpagina en pakketverzendtekst | Eigenaarpublicatie eerder gecontroleerd; huidige MAIN 196690379018 | [Publicatie en voorbereiding](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/repairs/2026-11-16-shipping/shipping-copy-preview.json) |
+| Google-proef Wandtegels → pallet | Eén positief voorbeeld zichtbaar op eigenaarscreenshot van 17 november | [Preview en huidige correctie](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/repairs/2026-11-16-shipping/documentation-check-2026-11-17.json) |
 | Google volledige palletregel | CONCEPT; bronvelden van rij 2–10 moeten worden gecorrigeerd | Geen volledige test/activatie bevestigd |
 | Google overige groepen, kosten en drempels | NOG NIET AFGEROND | Oude productoverschrijvingen apart oplossen |
 
@@ -54,7 +54,7 @@ De nieuwe optie heeft geen algemene gratisgrens op optieniveau. Anders zou een g
 
 Alle vier collecties zijn ongepubliceerde technische selecties. Samen tellen zij 28.977 actieve producten. Dat is geen bewijs dat ieder actief product ook in Google is gepubliceerd. Normale producten volgen de gecontroleerde producttypen. Voor XXL is na maatcontrole de expliciete tag **bc_shipping_xxl** nodig; die sluit het product uit de gewone palletgroep. Nieuwe producttypen bij imports moeten op dekking worden gecontroleerd.
 
-De technische rollback staat in [native-deployment.json](repairs/2026-11-16-shipping/native-deployment.json). Eerst actuele actieve flags lezen, daarna nieuwe optie uit / oude aan in één marketUpdate. Bij terugzetten van tarieven ook de publieke bezorgtekst beoordelen. Geen latere wijzigingen blind overschrijven.
+De technische rollback staat in [native-deployment.json](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/repairs/2026-11-16-shipping/native-deployment.json). Eerst actuele actieve flags lezen, daarna nieuwe optie uit / oude aan in één marketUpdate. Bij terugzetten van tarieven ook de publieke bezorgtekst beoordelen. Geen latere wijzigingen blind overschrijven.
 
 ## 4. Waarom de badnamen dubbel lijken
 
@@ -111,11 +111,11 @@ De productmelding is ingericht voor de eerder gecontroleerde 66 pakketproducttyp
 
 ## 7. Bewijs en beheer
 
-- [Actuele technische regels](repairs/2026-11-16-shipping/rules.json)
-- [Readback, aliastellingen en screenshotbeoordeling van 17 november](repairs/2026-11-16-shipping/documentation-check-2026-11-17.json)
-- [Eerdere 18 geslaagde tariefquotes](repairs/2026-11-16-shipping/native-quotes.json)
-- [Actuele Google-overdracht](repairs/2026-11-16-shipping/google-setup-check.json)
-- [Eerdere productniveaucontrole in Google](repairs/2026-11-16-shipping/google-wall-tile-preview.json)
-- [Dossier en eerdere uitvoering](repairs/2026-11-16-shipping/README.md)
+- [Actuele technische regels](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/repairs/2026-11-16-shipping/rules.json)
+- [Readback, aliastellingen en screenshotbeoordeling van 17 november](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/repairs/2026-11-16-shipping/documentation-check-2026-11-17.json)
+- [Eerdere 18 geslaagde tariefquotes](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/repairs/2026-11-16-shipping/native-quotes.json)
+- [Actuele Google-overdracht](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/repairs/2026-11-16-shipping/google-setup-check.json)
+- [Eerdere productniveaucontrole in Google](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/repairs/2026-11-16-shipping/google-wall-tile-preview.json)
+- [Dossier en eerdere uitvoering](https://github.com/jlamping1997/badkamercity/blob/2b611ae94a6e1834396649e1e7a423e06d871c9d/docs/repairs/2026-11-16-shipping/README.md)
 
 Deze beurt zijn alleen documentatiebestanden in Git aangepast. Geen Shopify-/Google-instelling, producttype, prijs, voorraad of themafile gewijzigd. De beschermde canonieke config/settings_data.json-uitzondering blijft bestaan. Geen lokale Git-checkout in deze scratchmap en geen Windows-synchronisatie geclaimd.
